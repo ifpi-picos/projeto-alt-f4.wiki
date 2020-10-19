@@ -3,6 +3,7 @@
 * Interatividade e Responsividade;
 * CRUD;
 * Página de Administradores;
-* Cadastro de Notícia e Atualizações, Define se uma notícia deve ficar ou não inativa;
+* Cadastro de Notícia e Atualizações;
 * Busca de Notícias;
+* Status de Notícia;
 * Animações;
