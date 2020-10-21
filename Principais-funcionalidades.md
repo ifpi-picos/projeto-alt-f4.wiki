@@ -3,7 +3,7 @@
 * Interatividade e Responsividade;
 * CRUD;
 * Página de Administradores;
-* Cadastro de Notícia e Atualizações;
+* inserir e esconder noticias;
 * Busca de Notícias;
 * Status de Notícia;
 * Animações;
