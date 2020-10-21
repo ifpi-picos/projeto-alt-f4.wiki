@@ -4,6 +4,4 @@
 * CRUD;
 * Página de Administradores;
 * inserir e esconder noticias;
-* Busca de Notícias;
 * Status de Notícia;
-* Animações;
