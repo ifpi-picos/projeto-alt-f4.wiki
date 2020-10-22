@@ -10,5 +10,5 @@ Radical Dreamers é uma empresa gamer de Picos Piauí que tem como novo propósi
 |Lucas Lima       | Lucassky08@gmail.com       | https://github.com/Lukas00-gif     | 
 |Janderson Brito  | Jandersonbrito72@gmail.com | https://github.com/droid-janderson | 
 |Jailson Jhonatas | Mrjk044@gmail.com          | https://github.com/jailsonjhonatas | 
-|Lucas Mattos     | -------------              | https://github.com/mattos251       | 
+|Lucas Mattos     | lucassousamattos@hotmail.com | https://github.com/mattos251      | 
 
