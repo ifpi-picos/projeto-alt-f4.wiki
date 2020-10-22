@@ -13,4 +13,4 @@
 
 * gerenciar noticias
 * gerenciar imagens
-* ocultar e adicionar, editar
+*  adicionar ,editar e ocultar 
