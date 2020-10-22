@@ -1,5 +1,0 @@
-
-***
-Arroz
-***
-Feijao> tal
