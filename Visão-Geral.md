@@ -4,7 +4,7 @@ Radical Dreamers é uma empresa gamer de Picos Piauí que tem como novo propósi
 ***
 
 # Equipe de Desenvolvimento
-
+![altf4](blob:https://web.whatsapp.com/6ff61576-8391-46dc-aace-37360f195233)
 <Alt F4/>
 
 | Membros         |      E-mail                |                 Github             | 
