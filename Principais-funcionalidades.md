@@ -5,11 +5,11 @@
 * Página de Administradores;
 * Status de Notícia;
 * criar o site no git direto pelo firebase
-* deploy pelo firebase linkado pelo github
+* Deploy pelo Firebase linkado pelo Github
 * Usar Editores de texto para Formatação da página pelo firebase
 
 ## Funcionalidades Administrativas
 
-* gerenciar noticias
-* gerenciar imagens
-* adicionar ,editar e ocultar 
+* Gerenciar Noticias
+* Gerenciar Imagens
+* Adicionar, Editar e Ocultar 
