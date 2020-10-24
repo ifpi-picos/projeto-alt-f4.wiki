@@ -7,10 +7,10 @@
 
 # Equipe de Desenvolvimento
 
-|      Membros     |          E-mail      |               Git Hub              | 
-|        :---:     |          :---:       |               :---:                | 
-| Janderson Brito  | -------------------- | https://github.com/droid-janderson | 
-| Jailson Jhonatas | -------------------- | https://github.com/jailsonjhonatas | 
-|   Lucas Lima     | lucassky08@gmail.com | https://github.com/Lukas00-gif     | 
-|  Lucas Mattos    | -------------------- | https://github.com/mattos251       | 
+|      Membros     |              E-mail         |               Git Hub              | 
+|        :---:     |               :---:         |               :---:                | 
+| Janderson Brito  | --------------------        | https://github.com/droid-janderson | 
+| Jailson Jhonatas | --------------------        | https://github.com/jailsonjhonatas | 
+|   Lucas Lima     | lucassky08@gmail.com        | https://github.com/Lukas00-gif     | 
+|  Lucas Mattos    | lucassousa.d.m251@gmail.com | https://github.com/mattos251       | 
 
